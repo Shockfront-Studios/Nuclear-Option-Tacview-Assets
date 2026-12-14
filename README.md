@@ -1,2 +1,7 @@
 # Nuclear-Option-Tacview-Assets
-Tacview Assets for Nuclear Option
+Nuclear Option Data Add-On for Tacview.
+
+To install this add-on, unzip the content of the [latest release](https://github.com/Shockfront-Studios/Nuclear-Option-Tacview-Assets/releases/latest) to the designated Data Add-Ons location of your Tacview installation on your computer. See [Tacview Documentation](https://www.tacview.net/download/addons/en/) for further reference.
+
+Usage of these assets are subject to the [Nuclear Option EULA.](https://store.steampowered.com//eula/2168680_eula_0)
+
